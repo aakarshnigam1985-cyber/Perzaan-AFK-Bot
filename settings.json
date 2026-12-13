@@ -1,14 +1,14 @@
 {
   "name": "AFK Bot",
   "bot-account": {
-    "username": "PerzaanLive",
+    "username": "Mineverse_Bot",
     "password": "",
     "type": "offline"
   },
   "server": {
-    "ip": "example.aternos.me",
-    "port": 92591,
-    "version": "1.21.1"
+    "ip": "mineverse-smp.fgh.wtf",
+    "port": ,
+    "version": "26.3"
   },
   "position": {
     "enabled": true,
@@ -31,8 +31,9 @@
       "repeat-delay": 500,
       "messages": [
         "I'm a regular player",
-        "Subscribe to Perzaan Gaming!",
-        "I like to play Minecraft!"
+        "Subscribe to @MineQuest_edits!",
+        "I like to play Minecraft!",
+        "server owner is Not_MineQuest , dont forget to subscribe him"
       ]
     },
     "chat-log": true,
