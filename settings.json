@@ -6,9 +6,9 @@
     "type": "offline"
   },
   "server": {
-    "ip": "Mineverse-smp.aternos.me",
-    "port": 17991,
-    "version": "26.2"
+    "ip": "mineverse-smp.fgh.wtf",
+    "port": ,
+    "version": "26.3"
   },
   "position": {
     "enabled": true,
